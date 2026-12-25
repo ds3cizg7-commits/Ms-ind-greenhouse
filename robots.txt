@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://ds3cizg7-commits.github.io/Ms-ind-greenhouse/sitemap.xml
