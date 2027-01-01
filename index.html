@@ -812,6 +812,11 @@ a.nav-btn{display:inline-flex;align-items:center;text-decoration:none}
 @media (max-width:420px){
   .diy-mc-parts li{grid-template-columns:1fr;gap:2px}
 }
+@media (max-width:620px){
+  .diy-zoom{width:36px;height:36px;padding:0;justify-content:center}
+  .diy-zoom .ico{width:18px;height:18px}
+  .diy-zoom-text{display:none}
+}
 @media (min-width:620px){
   .diy-figure figcaption{padding:13px 20px 14px}
 }
@@ -1633,7 +1638,7 @@ a.nav-btn{display:inline-flex;align-items:center;text-decoration:none}
         <figure class="diy-figure" data-reveal>
           <a class="diy-figure-link" href="images/diy-remote-monitoring.png" target="_blank" rel="noopener" aria-label="비닐하우스 DIY 원격 모니터링·제어 개념도 크게 보기 (새 창)">
             <img src="images/diy-remote-monitoring.png" alt="비닐하우스 DIY 원격 모니터링·제어 개념도. 인터넷 없는 하우스에 공폰(핫스팟)이나 LTE 라우터(예: TL-MR100)와 유심(알뜰 월 3천 원대~)으로 24시간 Wi-Fi 존을 만들고, 와이파이 온·습도계, 스마트 플러그, 와이파이 홈캠을 연결하는 구성. 아래에는 대형 히터·양수 펌프·고전력 모터(220V)는 스마트 플러그에 직접 연결 금지, 전자접촉기(MC)·배전반을 거쳐 전기기사·전문업체 시공 권장 안내." width="1920" height="1080" loading="lazy" decoding="async">
-            <span class="diy-zoom" aria-hidden="true"><svg class="ico"><use href="#i-expand"/></svg>눌러서 크게 보기</span>
+            <span class="diy-zoom" aria-hidden="true"><svg class="ico"><use href="#i-expand"/></svg><span class="diy-zoom-text">눌러서 크게 보기</span></span>
           </a>
           <figcaption><strong>기초 개념도</strong> — 그림을 누르면 원본 크기로 크게 볼 수 있습니다. 실제 설치 전에는 제품 정격·방수·결로 조건을 꼭 확인하세요.</figcaption>
         </figure>
