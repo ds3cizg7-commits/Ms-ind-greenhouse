@@ -644,6 +644,42 @@ h1,h2,h3,p,figure,dl,dd{margin:0}
 .news-shots{gap:10px}
 .news-shots .shot{border-radius:14px}
 .news-shots .shot-txt{font-size:13.5px}
+.news-shorts{
+  margin:2px 0 0;display:flex;flex-direction:column;align-items:center;gap:12px;
+  background:radial-gradient(120% 140% at 100% 0%,rgba(64,145,108,.4) 0%,rgba(64,145,108,0) 58%),linear-gradient(160deg,#102A20 0%,#1B4332 100%);
+  color:#fff;border-radius:18px;padding:16px 14px;
+  box-shadow:0 1px 2px rgba(16,42,32,.08),0 20px 40px -24px rgba(16,42,32,.6);
+}
+.news-shorts-head{display:flex;flex-direction:column;align-items:center;gap:7px;text-align:center;min-width:0}
+.news-shorts-label{
+  display:inline-flex;align-items:center;gap:7px;
+  background:rgba(247,206,107,.14);border:1px solid rgba(247,206,107,.5);color:#F7CE6B;
+  font-size:13px;font-weight:800;letter-spacing:.02em;line-height:1.4;padding:5px 12px;border-radius:999px;
+}
+.news-shorts-label .ico{width:15px;height:15px;stroke-width:2.2}
+.news-shorts-title{font-size:15px;font-weight:700;line-height:1.5;color:rgba(255,255,255,.9);word-break:keep-all;max-width:460px}
+.news-shorts-title strong{color:#fff;font-weight:800}
+.news-shorts-frame{
+  position:relative;width:100%;max-width:300px;aspect-ratio:9 / 16;
+  border-radius:16px;overflow:hidden;background:#0B1912;
+  border:1px solid rgba(255,255,255,.18);
+  box-shadow:0 14px 32px -16px rgba(0,0,0,.75),0 0 0 5px rgba(255,255,255,.06);
+}
+.news-shorts-frame iframe{position:absolute;inset:0;width:100%;height:100%;border:0;display:block;background:#0B1912}
+.news-shorts-link{
+  display:inline-flex;align-items:center;justify-content:center;gap:7px;min-height:46px;
+  padding:0 20px;border-radius:12px;background:#fff;color:var(--green-950);
+  font-size:15px;font-weight:800;letter-spacing:-.015em;text-decoration:none;text-align:center;
+  box-shadow:0 10px 22px -14px rgba(0,0,0,.6);transition:background .18s,transform .12s;
+}
+.news-shorts-link:hover{background:var(--green-50)}
+.news-shorts-link:active{transform:scale(.98)}
+.news-shorts-link .ico{width:17px;height:17px;stroke-width:2.2}
+.news-shorts-note{font-size:12.5px;line-height:1.5;color:rgba(255,255,255,.7);text-align:center;word-break:keep-all}
+@media (min-width:760px){
+  .news-shorts{padding:20px 18px}
+  .news-shorts-title{font-size:16px}
+}
 .news-more-body.news-essay{padding-top:10px;gap:15px}
 .news-essay p{font-size:16px;line-height:1.88;color:var(--ink);word-break:keep-all;max-width:780px}
 .news-essay .news-essay-lead{font-size:clamp(16.5px,2.2vw,17.5px);line-height:1.82;font-weight:600;color:var(--green-950);letter-spacing:-.02em}
@@ -997,6 +1033,17 @@ h1,h2,h3,p,figure,dl,dd{margin:0}
               <summary><span>이야기 자세히 보기 · 사진 5장</span><span class="news-chev" aria-hidden="true"><svg class="ico"><use href="#i-arrow"/></svg></span></summary>
               <div class="news-more-body">
                 <p><strong>7월 11일</strong>, 제천 현장의 아침은 다행히 흐렸습니다. 무거운 구름 아래에서 서까래 아치를 하나씩 세워 올리며 시작한 한여름 하우스 시공기입니다.</p>
+                <figure class="news-shorts">
+                  <figcaption class="news-shorts-head">
+                    <span class="news-shorts-label"><svg class="ico" aria-hidden="true"><use href="#i-film"/></svg>영상으로 보는 현장</span>
+                    <p class="news-shorts-title"><strong>34도 불더위 속 반 평 그늘, 제천 아버지들의 비닐하우스 시공기</strong> — 유튜브 쇼츠 「내고향제천」</p>
+                  </figcaption>
+                  <div class="news-shorts-frame">
+                    <iframe src="https://www.youtube-nocookie.com/embed/AsQQBigER18" title="34도 불더위 속 반 평 그늘, 제천 아버지들의 비닐하우스 시공기 #쇼츠" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                  </div>
+                  <a class="news-shorts-link" href="https://www.youtube.com/shorts/AsQQBigER18" target="_blank" rel="noopener">▶ YouTube Shorts에서 크게 보기</a>
+                  <p class="news-shorts-note">영상이 보이지 않으면 위 버튼을 눌러 유튜브 앱에서 크게 보실 수 있습니다.</p>
+                </figure>
                 <p>이튿날 <strong>7월 12일</strong> 해가 뜨자 하늘은 단번에 파랗게 열렸고, 한낮 기온은 <strong>34°C</strong> 가까이 올라갔습니다. 골조 위에 올라가 도리를 얹다 보면 뜨거운 철파이프가 장갑 너머로 손바닥을 데울 정도였습니다. "아휴, 너무 더워서 일을 못 하겠다…" 현장에서는 그런 한숨도 절로 나왔습니다.</p>
                 <p>그래도 일은 정석대로 해야 합니다. 골조 위에는 <strong>반 평만 한 검은 차광막</strong>을 임시로 덮어 작은 그늘을 만들고, 그 그늘 아래에서 사다리를 놓아 가며 <strong>상부 도리 작업</strong>을 이어 갔습니다. 몇 발짝 그늘이라도 시원하게 느껴지는 날이었습니다. "더위야, 싸워 보자!" 하고 서로에게 웃어 보이며 손을 놀렸습니다.</p>
                 <p>골조가 제 모양을 갖추자 <strong>양개 슬라이딩 문틀</strong>을 반듯하게 세우고, 측면에는 <strong>X자 사선 가새</strong>를 대어 바람에도 흔들리지 않도록 단단히 잡아 주었습니다. 한낮에는 삽을 들고 하우스 둘레를 따라 <strong>치마비닐을 묻을 골</strong>을 팠습니다. 땀은 등줄기를 타고 흘렀지만, 대충 넘기지 않고 한 뼘 한 뼘 정석대로 마감했습니다.</p>
